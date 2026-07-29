@@ -1,4 +1,4 @@
-# GraphRAG vs Flat RAG — Enterprise Knowledge Base Comparison
+—→# GraphRAG vs Flat RAG — Enterprise Knowledge Base Comparison
 
 A working implementation comparing **standard vector RAG** against **graph-enhanced RAG** on corporate knowledge base. Demonstrates when graph RAG provides meaningfully better answers and when flat RAG is sufficient.
 
@@ -268,3 +268,12 @@ No OpenAI, no Neo4j, no external databases, no API keys. Runs 100% offline after
 ## License
 
 MIT
+
+
+---
+
+## How Kanerika Uses This Pattern
+
+Kanerika evaluates GraphRAG versus flat RAG for clients before recommending an architecture — the multi-hop and entity-aggregation questions in this benchmark are the same shape of question enterprise knowledge bases surface once documents span multiple departments and authors. This repo is the evaluation harness we use to make that call with actual scored comparisons rather than a vendor's marketing claim.
+
+Learn more about Kanerika's enterprise AI services → [kanerika.com](https://kanerika.com/)
